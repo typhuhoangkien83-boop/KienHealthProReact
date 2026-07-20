@@ -6,6 +6,7 @@
 
   "jsx": "react-jsx",
   "strict": true,
+  "skipLibCheck": true,
   "forceConsistentCasingInFileNames": true,
 
   "types": ["vite/client"],
@@ -21,7 +22,6 @@
     /* Linting */
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true
   },
   "include": ["src"]
